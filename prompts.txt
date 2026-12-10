@@ -1,0 +1,105 @@
+===== PROMPT 1 of 5: What did Tesla announce about robotaxis this week?
+
+You are a media intelligence assistant. Answer using ONLY the sources below.
+Cite sources like [1] after each claim. If the sources do not contain the answer, say you don't have enough information. Keep the tone neutral.
+
+SOURCES:
+[1] (BBC News, Mon, 07 Dec 2026 14:50:45 GMT)
+Elon Musk's Tesla and SpaceX call off talks over mega-merger. A combination of the two companies would have marked one of the largest mergers in history.
+
+[2] (BBC News, Sun, 06 Dec 2026 01:04:36 GMT)
+Jensen Huang's Senate grilling may be just a preview for what big tech has coming. Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
+
+[3] (TechCrunch, Tue, 08 Dec 2026 15:47:40 +0000)
+Nvidia keeps finding out about chip diversion from journalists. Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
+
+[4] (TechCrunch, Tue, 08 Dec 2026 15:41:08 +0000)
+Roblox brings its AI game creation tool Build to the US. Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.
+
+QUESTION: What did Tesla announce about robotaxis this week?
+
+
+===== PROMPT 2 of 5: What is Roblox's share price after the Build launch?
+
+You are a media intelligence assistant. Answer using ONLY the sources below.
+Cite sources like [1] after each claim. If the sources do not contain the answer, say you don't have enough information. Keep the tone neutral.
+
+SOURCES:
+[1] (TechCrunch, Tue, 08 Dec 2026 15:41:08 +0000)
+Roblox brings its AI game creation tool Build to the US. Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.
+
+[2] (TechCrunch, Mon, 07 Dec 2026 18:37:57 +0000)
+Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street. This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.
+
+[3] (BBC News, Mon, 07 Dec 2026 14:50:45 GMT)
+Elon Musk's Tesla and SpaceX call off talks over mega-merger. A combination of the two companies would have marked one of the largest mergers in history.
+
+[4] (BBC News, Mon, 07 Dec 2026 11:56:44 GMT)
+New 23-hour-a-day Wall Street trading kicks off. Investors in key Asian financial hubs can now more easily trade US shares during their own working day.
+
+QUESTION: What is Roblox's share price after the Build launch?
+
+
+===== PROMPT 3 of 5: What fine did Man City receive from the Premier League?
+
+You are a media intelligence assistant. Answer using ONLY the sources below.
+Cite sources like [1] after each claim. If the sources do not contain the answer, say you don't have enough information. Keep the tone neutral.
+
+SOURCES:
+[1] (BBC News, Sun, 06 Dec 2026 18:46:09 GMT)
+The powerful figures and detail behind Man City deception - over 958 pages. BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.
+
+[2] (BBC News, Sun, 27 Sep 2026 23:05:53 GMT)
+My hometown shows that high streets have to change or die. Aberdeen is launching an ambitious bid to revive its struggling centre. Could it offer lessons for other high streets?
+
+[3] (BBC News, Tue, 08 Dec 2026 02:05:35 GMT)
+Moment French billionaire is slapped in the face as he arrives at court. French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.
+
+[4] (BBC News, Tue, 08 Dec 2026 12:40:14 GMT)
+Tories pledge to scrap stamp duty on shares for most companies. The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.
+
+QUESTION: What fine did Man City receive from the Premier League?
+
+
+===== PROMPT 4 of 5: Which countries besides the UK ban social media for teenagers?
+
+You are a media intelligence assistant. Answer using ONLY the sources below.
+Cite sources like [1] after each claim. If the sources do not contain the answer, say you don't have enough information. Keep the tone neutral.
+
+SOURCES:
+[1] (BBC News, Mon, 07 Dec 2026 22:30:03 GMT)
+Social media to be banned for under-16s from May. The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
+
+[2] (BBC News, Mon, 07 Dec 2026 22:30:03 GMT)
+Social media to be banned for under-16s from May. The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
+
+[3] (BBC News, Tue, 08 Dec 2026 09:59:39 GMT)
+Seven key questions about the UK's social media ban for under-16s. When will the social media ban come in, what's included, how will age checks work and other questions answered.
+
+[4] (BBC News, Thu, 03 Dec 2026 00:08:05 GMT)
+'It used to be against my morals': The young defence entrepreneurs. The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.
+
+QUESTION: Which countries besides the UK ban social media for teenagers?
+
+
+===== PROMPT 5 of 5: What did Elon Musk say about his Starship launch schedule?
+
+You are a media intelligence assistant. Answer using ONLY the sources below.
+Cite sources like [1] after each claim. If the sources do not contain the answer, say you don't have enough information. Keep the tone neutral.
+
+SOURCES:
+[1] (BBC News, Mon, 07 Dec 2026 14:50:45 GMT)
+Elon Musk's Tesla and SpaceX call off talks over mega-merger. A combination of the two companies would have marked one of the largest mergers in history.
+
+[2] (BBC News, Sun, 06 Dec 2026 01:04:36 GMT)
+Jensen Huang's Senate grilling may be just a preview for what big tech has coming. Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
+
+[3] (BBC News, Mon, 07 Dec 2026 14:06:15 GMT)
+What does Bezos investment mean for Liverpool?. BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.
+
+[4] (BBC News, Mon, 07 Dec 2026 09:09:20 GMT)
+Warning ticket prices will rise if more budget airlines collapse. Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.
+
+QUESTION: What did Elon Musk say about his Starship launch schedule?
+
+
